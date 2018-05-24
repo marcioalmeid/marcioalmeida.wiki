@@ -6,7 +6,17 @@ Welcome to the marcioalmeida wiki!
 
 _**The Arrow operator**_ In Java lambda a new arrow operator -> was introduced divides the lambda expression in two parts (n) -> nn The right side specify the action of the lambda expression, in the other words n becames nn
 
-_**Block Lambdas**_ When the arrow operator has more than one statement MyString reverseStr = (str) -> { String result = ""; for(int i = str.length()-1; i >= 0; i--) result += str.charAt(i); return result; };
+_**Block Lambdas**_ When the arrow operator has more than one statement 
+
+MyString reverseStr = (str) -> {
+
+ String result = ""; 
+
+for(int i = str.length()-1; i >= 0; i--) 
+
+result += str.charAt(i); return result;
+
+ };
 
 _**Generic Functional Interfaces**_
 
