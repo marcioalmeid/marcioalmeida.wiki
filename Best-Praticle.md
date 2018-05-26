@@ -3,6 +3,8 @@
 3. Give common prefixes or suffixes to Spring bean configuration files
 4. Avoid using import elements within Spring XML configuration files as much as possible
 
+***
+
 **5. Stay away from auto wiring in XML based bean configurations**
 
 Enable the “autowire” attribute in `<bean>`.
@@ -20,6 +22,7 @@ Enable the “autowire” attribute in `<bean>`.
 
 	**public void setPerson(Person person) {**
    ...
+***
 
 6. Always externalize bean property values with property placeholders
 7. Select default version-less XSD when importing namespace definitions
@@ -38,7 +41,10 @@ Enable the “autowire” attribute in `<bean>`.
 **20. Use SessionFactory and EntityManager directly in your DAO beans**
 21. Summary
 
-**References:
+***
+
+**References:**
+
 https://examples.javacodegeeks.com/enterprise-java/spring/20-spring-framework-best-practices/
 
 http://www.mkyong.com/spring/spring-auto-wiring-beans-in-xml/
