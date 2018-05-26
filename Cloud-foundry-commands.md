@@ -3,6 +3,7 @@
 *  cf scale cf-spring -m 1G (Scale memory)
 *  cf scale cf-spring -k 516M (Scale disk)
 *  cf logs cf-spring  (logs)
+
 **(create database service )**
 *  cf marketplace -s elephantsql
 *  cf create-service elephantsql turtle cf-spring-db 
