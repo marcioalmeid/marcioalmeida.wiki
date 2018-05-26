@@ -3,6 +3,16 @@
 3. Give common prefixes or suffixes to Spring bean configuration files
 4. Avoid using import elements within Spring XML configuration files as much as possible
 5. Stay away from auto wiring in XML based bean configurations
+use:
+
+  **<http://www.springframework.org/schema/beans/spring-beans.xsd" default-autowire="byType">** in Bean.xml
+
+  **instead**:  Mixing auto wiring with explicit setter 
+  ...
+        **@Autowired**
+	**public void setPerson(Person person) {**
+   ...
+
 6. Always externalize bean property values with property placeholders
 7. Select default version-less XSD when importing namespace definitions
 8. Always place classpath prefix in resource paths
