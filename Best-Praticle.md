@@ -2,14 +2,22 @@
 2. Place Spring bean configuration files under a folder instead of root folder
 3. Give common prefixes or suffixes to Spring bean configuration files
 4. Avoid using import elements within Spring XML configuration files as much as possible
-5. Stay away from auto wiring in XML based bean configurations
-use:
 
-  **<http://www.springframework.org/schema/beans/spring-beans.xsd" default-autowire="byType">** in Bean.xml
+**5. Stay away from auto wiring in XML based bean configurations**
 
-  **instead**:  Mixing auto wiring with explicit setter 
+Enable the “autowire” attribute in `<bean>`.
+* no – Default, no auto wiring, set it manually via “ref” attribute
+* byName – Auto wiring by property name. If the name of a bean is same as the name of other bean property, auto wire it.
+* byType – Auto wiring by property data type. If data type of a bean is compatible with the data type of other bean property, auto wire it.
+* constructor – byType mode in constructor argument.
+* autodetect – If a default constructor is found, use “autowired by constructor”; Otherwise, use “autowire by type”
+  **<http://www.springframework.org/schema/beans/spring-beans.xsd" default-autowire="**byType**">** in Bean.xml
+
+  **Avoid  Mixing auto wiring with explicit setter or constructor injection in xml bean definitions might cause confusion**
+
   ...
         **@Autowired**
+
 	**public void setPerson(Person person) {**
    ...
 
@@ -30,7 +38,10 @@ use:
 **20. Use SessionFactory and EntityManager directly in your DAO beans**
 21. Summary
 
+**References:
 https://examples.javacodegeeks.com/enterprise-java/spring/20-spring-framework-best-practices/
+
+http://www.mkyong.com/spring/spring-auto-wiring-beans-in-xml/
 
 Project Example:
 https://github.com/spring-io/sagan
