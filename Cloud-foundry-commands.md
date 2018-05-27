@@ -4,6 +4,10 @@
 *  cf scale cf-spring -k 516M (Scale disk)
 *  cf logs cf-spring  (logs)
 
+**Deploy**
+
+cf push spring-hellospring-helloworld-cf -p target/spring-helloworld-cf-0.0.1-SNAPSHOT.jar
+
 **(create database service )**
 *  cf marketplace -s elephantsql
 *  cf create-service elephantsql turtle cf-spring-db 
