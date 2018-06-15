@@ -1,1 +1,1 @@
-https://stackblitz.com/angular/mkpmenymdve
+https://stackblitz.com/angular/
