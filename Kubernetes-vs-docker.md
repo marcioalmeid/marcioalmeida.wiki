@@ -1,1 +1,0 @@
-https://www.sumologic.com/blog/devops/kubernetes-vs-docker/
